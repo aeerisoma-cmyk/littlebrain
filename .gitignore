@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+frames/
+littlebrain.gif
+.DS_Store
+docs/frames-spiral/

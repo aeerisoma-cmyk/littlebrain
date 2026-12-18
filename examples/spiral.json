@@ -1,0 +1,116 @@
+{
+  "dataset": "spiral",
+  "points": 240,
+  "hidden": [
+    16,
+    16
+  ],
+  "epochs": 2000,
+  "seconds": 4.43,
+  "loss": 0.0405,
+  "accuracy": 0.9917,
+  "frames": 0,
+  "frames_dir": null,
+  "history": [
+    {
+      "epoch": 100,
+      "loss": 0.6667,
+      "accuracy": 0.6083
+    },
+    {
+      "epoch": 200,
+      "loss": 0.66,
+      "accuracy": 0.6167
+    },
+    {
+      "epoch": 300,
+      "loss": 0.651,
+      "accuracy": 0.6292
+    },
+    {
+      "epoch": 400,
+      "loss": 0.6434,
+      "accuracy": 0.6167
+    },
+    {
+      "epoch": 500,
+      "loss": 0.6318,
+      "accuracy": 0.6583
+    },
+    {
+      "epoch": 600,
+      "loss": 0.6017,
+      "accuracy": 0.6708
+    },
+    {
+      "epoch": 700,
+      "loss": 0.5799,
+      "accuracy": 0.6667
+    },
+    {
+      "epoch": 800,
+      "loss": 0.5985,
+      "accuracy": 0.6333
+    },
+    {
+      "epoch": 900,
+      "loss": 0.5107,
+      "accuracy": 0.7542
+    },
+    {
+      "epoch": 1000,
+      "loss": 0.4688,
+      "accuracy": 0.7708
+    },
+    {
+      "epoch": 1100,
+      "loss": 0.3509,
+      "accuracy": 0.8792
+    },
+    {
+      "epoch": 1200,
+      "loss": 0.2646,
+      "accuracy": 0.925
+    },
+    {
+      "epoch": 1300,
+      "loss": 0.1643,
+      "accuracy": 0.9625
+    },
+    {
+      "epoch": 1400,
+      "loss": 0.1537,
+      "accuracy": 0.9458
+    },
+    {
+      "epoch": 1500,
+      "loss": 0.107,
+      "accuracy": 0.9833
+    },
+    {
+      "epoch": 1600,
+      "loss": 0.0691,
+      "accuracy": 0.9875
+    },
+    {
+      "epoch": 1700,
+      "loss": 0.0648,
+      "accuracy": 0.9875
+    },
+    {
+      "epoch": 1800,
+      "loss": 0.0568,
+      "accuracy": 0.9875
+    },
+    {
+      "epoch": 1900,
+      "loss": 0.0655,
+      "accuracy": 0.9833
+    },
+    {
+      "epoch": 2000,
+      "loss": 0.0405,
+      "accuracy": 0.9917
+    }
+  ]
+}

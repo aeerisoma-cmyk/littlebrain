@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "littlebrain"
+version = "1.0.0"
+description = "Watch a tiny neural network learn, live in your terminal."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = [
+    "neural-network",
+    "backpropagation",
+    "terminal",
+    "ascii-art",
+    "visualization",
+    "education",
+    "zero-dependencies",
+]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+
+[project.scripts]
+littlebrain = "littlebrain.cli:main"
+
+[tool.setuptools]
+packages = ["littlebrain"]
