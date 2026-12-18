@@ -16,7 +16,7 @@ cd littlebrain
 python3 -m littlebrain
 ```
 
-Python 3.9 or newer. Nothing to install.
+Python 3.10 or newer. Nothing to install.
 
 ![The terminal view](docs/terminal.png)
 

@@ -7,7 +7,7 @@ name = "littlebrain"
 version = "1.0.0"
 description = "Watch a tiny neural network learn, live in your terminal."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 keywords = [
     "neural-network",
